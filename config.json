@@ -1,0 +1,53 @@
+{
+    "pairs": [
+        [
+            "MS",
+            "GS"
+        ],
+        [
+            "XOM",
+            "CVX"
+        ],
+        [
+            "GOOG",
+            "GOOGL"
+        ],
+        [
+            "AAPL",
+            "MSFT"
+        ],
+        [
+            "AMD",
+            "NVDA"
+        ],
+        [
+            "JPM",
+            "BAC"
+        ],
+        [
+            "C",
+            "WFC"
+        ],
+        [
+            "HD",
+            "LOW"
+        ],
+        [
+            "TGT",
+            "WMT"
+        ],
+        [
+            "COP",
+            "EOG"
+        ]
+    ],
+    "lookback": 200,
+    "rebalance_freq": 24,
+    "cost_bps": 0.0005,
+    "leverage": 1.0,
+    "min_prob_calm": 0.50,
+    "max_phi": 0.999,
+    "data_days": 730,
+    "data_interval": "1h",
+    "state_file": "strategy_state.json"
+}
