@@ -1,4 +1,4 @@
-# Regime-Adaptive Statistical Arbitrage System
+# Adaptive Unsupervised Regime Arbitrage
 
 ## Overview
 
